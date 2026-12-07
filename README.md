@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Rahulsaroj02/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Rahulsaroj02/LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Rahulsaroj02/LeetCode/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
+| [3804-number-of-centered-subarrays](https://github.com/Rahulsaroj02/LeetCode/tree/master/3804-number-of-centered-subarrays) |
 | [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/Rahulsaroj02/LeetCode/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Two Pointers
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Rahulsaroj02/LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Rahulsaroj02/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Rahulsaroj02/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
+| [3804-number-of-centered-subarrays](https://github.com/Rahulsaroj02/LeetCode/tree/master/3804-number-of-centered-subarrays) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -158,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Rahulsaroj02/LeetCode/tree/master/0062-unique-paths) |
+## Enumeration
+|  |
+| ------- |
+| [3804-number-of-centered-subarrays](https://github.com/Rahulsaroj02/LeetCode/tree/master/3804-number-of-centered-subarrays) |
 <!---LeetCode Topics End-->
